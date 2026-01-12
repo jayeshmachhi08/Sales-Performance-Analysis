@@ -1,0 +1,16 @@
+# Python auto-generated
+__pycache__/
+*.pyc
+
+# VS Code local settings
+.vscode/
+
+# Secrets
+.env
+
+# Raw / private data
+data/
+
+# OS junk
+.DS_Store
+Thumbs.db
